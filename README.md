@@ -1,2 +1,2 @@
-# DungeonOfClash
-The First Game Development I Make it
+# Game - DungeonOfClash
+This game is study-purpose game, for my personal project.
